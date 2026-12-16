@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;150;110" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;170;210" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Lineage / Metadata Graph Lines (Background) -->
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" fill="none" stroke-dasharray="6 6">
+    <path d="M 80 260 Q 300 210 600 250 T 1120 230">
+      <animate attributeName="stroke-dashoffset" values="0;-24" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 100 60 Q 380 90 650 50 T 1100 80" stroke="#c084fc">
+      <animate attributeName="stroke-dashoffset" values="0;24" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Floating Data Nodes (Background) -->
+  <g fill="#38bdf8" fill-opacity="0.5">
+    <circle cx="140" cy="245" r="4">
+      <animate attributeName="r" values="4;6;4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="75" r="4" fill="#c084fc">
+      <animate attributeName="r" values="4;6;4" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="940" cy="240" r="3.5" fill="#818cf8">
+      <animate attributeName="r" values="3.5;5.5;3.5" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Backdrop for Crisp Readability -->
+  <rect x="80" y="62" width="1040" height="196" rx="14" fill="#0f172a" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+    Awesome Data Catalog &amp; Metadata Explorer
+  </text>
+
+  <rect x="440" y="153" width="320" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <text x="600" y="188" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">
+    Curated Ecosystem of SaaS Platforms, Open-Source Catalogs &amp; Lineage Engines
+  </text>
+
+  <!-- Feature Pills (Foreground Bottom) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">
+    <rect x="275" y="212" width="140" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="345" y="229" text-anchor="middle">Data Discovery</text>
+
+    <rect x="435" y="212" width="150" height="26" rx="13" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.45"/>
+    <text x="510" y="229" text-anchor="middle">Column Lineage</text>
+
+    <rect x="605" y="212" width="150" height="26" rx="13" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.45"/>
+    <text x="680" y="229" text-anchor="middle">Data Governance</text>
+
+    <rect x="775" y="212" width="150" height="26" rx="13" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.45"/>
+    <text x="850" y="229" text-anchor="middle">Lakehouse Catalogs</text>
+  </g>
+</svg>
